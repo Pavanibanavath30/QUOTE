@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuoteFlow | Premium Quote Discovery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="app">
+        <div class="background-blobs">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+        </div>
+
+        <header>
+            <h1>Quote<span>Flow</span></h1>
+            <p>Elevate your day with timeless wisdom.</p>
+        </header>
+
+        <main>
+            <section id="quote-container" class="glass-card">
+                <div class="quote-content">
+                    <svg class="quote-icon" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 2.5 1 4 3 6M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 2.5 1 4 3 6">
+                        </path>
+                    </svg>
+                    <p id="quote-text">Click the button to fetch a dose of inspiration.</p>
+                    <cite id="quote-author">— Anonymous</cite>
+                </div>
+                <div class="controls">
+                    <button id="fetch-btn" class="primary-btn">
+                        <span>New Quote</span>
+                        <div class="btn-shine"></div>
+                    </button>
+                </div>
+            </section>
+
+            <section id="history-section">
+                <div class="section-header">
+                    <h2>Recent Discoveries</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div id="history-list" class="history-grid">
+                    <!-- History items will be injected here -->
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 QuoteFlow. Powered by Inspiration.</p>
+        </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
